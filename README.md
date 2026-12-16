@@ -7,7 +7,7 @@
 A full-stack weather application built with **FastAPI** and **Next.js** that delivers current conditions, a 24-hour forecast with an expandable 12-hour temperature trend chart, and a 7-day outlook. Forecasts come from [MET Norway](https://api.met.no/); place search uses [Open-Meteo's GeoNames-based geocoding service](https://open-meteo.com/en/docs/geocoding-api). The application is public, requires no authentication, and needs no API key.
 
 - **Live Demo:** [weather-glint.vercel.app](https://weather-glint.vercel.app) *(Next.js frontend on Vercel + FastAPI backend on Render's Python 3 free tier; cold starts after 15 minutes of idle time can take ~60 seconds. If the hosted backend is sleeping or unavailable, use [Run locally](#run-locally) below.)*
-- **Operating & Planning Docs:** [Reliability runbook](development-plans/RELIABILITY.md) · [Deployment guide](development-plans/DEPLOYMENT.md) · [Changelog](CHANGELOG.md) · [Open problems](development-plans/development-plan-03.md#open-problems)
+- **Operating & Planning Docs:** [Reliability runbook](docs/development-plans/RELIABILITY.md) · [Deployment guide](docs/development-plans/DEPLOYMENT.md) · [Changelog](CHANGELOG.md) · [Open problems](docs/development-plans/development-plan-03.md#open-problems)
 
 ## Previews
 
@@ -113,10 +113,10 @@ When backend response models change, regenerate the frontend TypeScript contract
 
 ## Deployment
 
-The active deployment target is **Vercel for Next.js** (`frontend/`) and **Render's Python 3 runtime for FastAPI** (`render.yaml`, `.python-version`, and `uv`). Vercel rewrites `/api/*` to the Render HTTPS origin via build-time `API_PROXY_TARGET`, keeping browser traffic on one origin. See the [deployment guide](development-plans/DEPLOYMENT.md); the earlier Docker Compose/Caddy VM setup is archived in the [VM restore kit](deployment-backups/virtual-machine/README.md).
+The active deployment target is **Vercel for Next.js** (`frontend/`) and **Render's Python 3 runtime for FastAPI** (`render.yaml`, `.python-version`, and `uv`). Vercel rewrites `/api/*` to the Render HTTPS origin via build-time `API_PROXY_TARGET`, keeping browser traffic on one origin. See the [deployment guide](docs/development-plans/DEPLOYMENT.md); the earlier Docker Compose/Caddy VM setup is archived in the [VM restore kit](docs/deployment-backups/virtual-machine/README.md).
 
 ## Security & Licenses
 
 - **Security:** See [SECURITY.md](SECURITY.md) for reporting guidelines and credential posture.
 - **Licenses & Attribution:** Original software is licensed under the [MIT License](LICENSE). Original artwork, documentation, and third-party data/provider attributions (MET Norway, Open-Meteo, GeoNames, CC BY 4.0) are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-- **Development Plans:** Sequential plans live in `development-plans/` ([Plan 01](development-plans/development-plan-01.md), [Plan 02](development-plans/development-plan-02.md), [Plan 03](development-plans/development-plan-03.md), [Plan 04](development-plans/development-plan-04.md)).
+- **Development Plans:** Sequential plans live in `docs/development-plans/` ([Plan 01](docs/development-plans/development-plan-01.md), [Plan 02](docs/development-plans/development-plan-02.md), [Plan 03](docs/development-plans/development-plan-03.md), [Plan 04](docs/development-plans/development-plan-04.md)).

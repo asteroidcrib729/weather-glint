@@ -13,7 +13,7 @@ This is a **deployment-layer backup**, not a complete copy of the application so
 
    ```powershell
    $repo = (Get-Location).Path
-   $kit = Join-Path $repo 'deployment-backups\virtual-machine'
+   $kit = Join-Path $repo 'docs\deployment-backups\virtual-machine'
    $files = @(
      'compose.yaml', 'deploy\Caddyfile', 'backend\Dockerfile',
      'frontend\Dockerfile', 'frontend\.dockerignore',
@@ -34,4 +34,4 @@ This is a **deployment-layer backup**, not a complete copy of the application so
 4. Reinstall frontend dependencies with `npm ci`, then run the repository checks and `npm run build`. Test the Compose config with `docker compose config` before starting containers. Run `docker compose up -d --build` when ready to start the VM stack; this does not replace or shut down the managed services automatically.
 5. Once the VM path is verified, remove the active `render.yaml` and Vercel project settings from the release branch if you no longer want managed deploys. Do not assume deleting `render.yaml` deletes a Render service; decommission services and domains in their dashboards deliberately.
 
-`development-plans/DEPLOYMENT.md` at the repository root documents the active Vercel + Render path. The file of the same name **inside this kit** documents the former VM path.
+`docs/development-plans/DEPLOYMENT.md` from the repository root documents the active Vercel + Render path. The file of the same name **inside this kit** documents the former VM path.

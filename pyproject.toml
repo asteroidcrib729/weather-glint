@@ -37,10 +37,12 @@ packages = ["backend"]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
 testpaths = ["backend/tests"]
+cache_dir = ".venv/.pytest_cache"
 
 [tool.ruff]
 line-length = 100
 target-version = "py314"
+cache-dir = ".venv/.ruff_cache"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
@@ -49,6 +51,10 @@ select = ["E", "F", "I", "UP", "B"]
 python_version = "3.14"
 strict = true
 files = ["backend"]
+cache_dir = ".venv/.mypy_cache"
+
+[tool.coverage.run]
+data_file = ".venv/.coverage"
 
 [tool.pyrefly]
 project-includes = ["backend"]
