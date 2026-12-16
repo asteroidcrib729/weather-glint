@@ -1,8 +1,8 @@
 services:
   - type: web
     name: atmos-weather-api
-    runtime: docker
+    runtime: python
     plan: free
-    dockerfilePath: backend/Dockerfile
-    dockerContext: .
+    buildCommand: uv sync --locked --no-dev
+    startCommand: uv run --no-sync uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT --no-access-log --no-proxy-headers
     healthCheckPath: /api/v1/health

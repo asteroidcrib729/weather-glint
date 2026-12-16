@@ -1,6 +1,6 @@
 # Third-party credits and asset record
 
-Reviewed against the current repository and linked provider terms on 2026-09-28. This records the sources used by Weather Glint; it does not replace their own licenses or service terms.
+Reviewed against the current repository and linked provider terms on 2026-09-28. This records the sources and non-MIT asset terms used by Weather Glint; it does not replace their own licenses or service terms. Original application source code, configuration, scripts, and tests are licensed under the [MIT License](LICENSE).
 
 ## Data and services shown to visitors
 
@@ -12,14 +12,18 @@ Reviewed against the current repository and linked provider terms on 2026-09-28.
 
 The forecast footer displays linked MET Norway, Open-Meteo, GeoNames, and CC BY 4.0 credits and says that data is adapted for display. The app does not use Open-Meteo's example country flags or its server source code. Credit does not imply that any provider endorses Weather Glint.
 
-## Original project assets
+## Original artwork and documentation (CC BY 4.0)
 
-At Faraz Hussain's direction, the original Weather Glint implementation and visual assets are attributed to him and made reusable under the separate MIT and CC BY 4.0 terms in [LICENSE.md](LICENSE.md). The current source inventory found:
+Original visual assets, Weather Glint branding artwork, and documentation owned by Faraz Hussain are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode). Where artwork is implemented in source code, the implementing code is also available under the [MIT License](LICENSE).
+
+Current original visual asset inventory:
 
 - `frontend/src/app/icon.svg`: project favicon.
 - `frontend/src/components/theme-toggle.tsx`: inline sun and moon SVGs.
 - `frontend/src/components/current-conditions.tsx`: CSS/Tailwind-drawn weather illustration.
 - Other interface artwork: code, CSS, and text/Unicode symbols, rather than downloaded image, icon, or font assets.
+
+You may share and adapt this original artwork and documentation, including commercially, if you give appropriate credit to Faraz Hussain, link to CC BY 4.0, and indicate changes. Credit must not suggest his endorsement (for example: “Weather Glint artwork by Faraz Hussain, CC BY 4.0; modified”). The CC BY 4.0 grant does not grant trademark rights in the Weather Glint name or override third-party terms.
 
 The project uses system Arial/Helvetica fallbacks; it does not bundle those typefaces. This is a repository inventory and owner attribution, not independent proof of authorship for every historical contribution. Check provenance before adding any new external artwork, fonts, or copied text.
 
