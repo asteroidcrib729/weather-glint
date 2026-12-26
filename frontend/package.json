@@ -16,12 +16,12 @@
     "measure:local": "node scripts/measure-local.mjs"
   },
   "dependencies": {
-    "next": "16.5.2",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
@@ -29,11 +29,11 @@
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "axe-core": "4.14.1",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
-    "eslint-config-next": "16.5.2",
+    "eslint-config-next": "16.5.3",
     "jsdom": "^31.3.0",
     "prettier": "3.10.3",
     "tailwindcss": "^4.3.5",
